@@ -1,3 +1,4 @@
+# Luiz fez jogo.py
 from personagens import Guerreiro, Mago, Curandeiro
 from guilda import Guilda, Inimigo
 

@@ -1,4 +1,4 @@
-
+# Anny fez guilda.py 
 import random
 from personagens import Personagem
 
