@@ -1,7 +1,7 @@
 class Personagem:
-    def __init__ (self,nome,vida,forca):
+    def __init__ (self, nome, vida, forca):
         self.nome = nome
-        self.vida_ = vida
+        self._vida = vida
         self.forca = forca 
 
     def get_vida(self):
@@ -11,7 +11,7 @@ class Personagem:
         return self._vida > 0
 
 def receber_dano(self, dano):
-    self._vida-= dano
+    self._vida -= dano
 
     if self._vida < 0:
      self._vida = 0
@@ -19,33 +19,33 @@ def receber_dano(self, dano):
 def curar(self, pontos):
     self._vida += pontos
 
-def atacar(self,alvo):
+def atacar(self, alvo):
     alvo.receber_dano(self.forca)
 
 def _str_(self):
-    return f"{self.npme} - Vida: {self._vida}"
+    return f"{self.nome} - Vida: {self._vida}"
 
 class Mago(Personagem):
-    def _init_(self, nome):
-        super()._init_(nome, 100,20)
+    def __init__(self, nome):
+        super().__init__(nome, 100, 20)
         self.mana = 50
 
-    def atacar(self,alvo):
+    def atacar(self, alvo):
         if self.mana >= 10:
             alvo.receber_dano(30)
             self.mana -= 10
 
 class Guerreiro(Personagem):
-    def _init_(self,nome):
-        super()._init_(nome, 150,25)
+    def __init__(self, nome):
+        super().__init__(nome, 150, 25)
         self.escudo = True
 
     def atacar(self, alvo):
         alvo.receber_dano(25)
 
 class Curandeiro(Personagem):
-    def _init_(self,nome):
-        super()._init_(nome,100, 10)
+    def __init__(self, nome):
+        super().__init__(nome, 100, 10)
 
     def atacar(self, alvo):
         alvo.receber_dano(5)
